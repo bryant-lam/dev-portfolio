@@ -31,7 +31,7 @@ const Hero = () => {
               Bryant Lam
             </h1>
             <h2 className="text-[30px] font-semibold text-black-100  leading-[52px]">
-              Full-Stack Developer
+              IT Support Specialist
             </h2>
             <div className="w-full text-[20px] font-medium text-white leading-[25px] flex flex-row items-center md:ml-[-7px]">
               <img src="/sewing-pin.svg" alt="" width={30} height={30} />
